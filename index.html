@@ -11,11 +11,11 @@
 <meta name="theme-color" content="#FDF7EC">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23B5532F'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='30' text-anchor='middle' fill='%23FDF7EC'%3Em%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito:wght@400;600;700;800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]motion\b/.test(location.search)){document.documentElement.classList.add('m');setTimeout(()=>document.documentElement.classList.remove('m'),3000)}</script>
 <style>
 :root{--primary:#B5532F;--primary-active:#953F21;--yellow:#E0A526;--yellow-soft:#F8E3B0;--canvas:#FDF7EC;--paper:#FFFCF5;--soft:#F4E3C8;--ink:#2E2418;--body:#4D4030;--muted:#7A6A55;--rule:#E8D9C0;--margin:#E7A48C;--green:#3F6B45;
---serif:"Young Serif",Georgia,serif;--sans:"Nunito",system-ui,sans-serif;--hand:"Caveat",cursive;--ease:cubic-bezier(.22,.8,.24,1);--max:1240px;--g:clamp(20px,4vw,56px)}
+--serif:"Shrikhand",Georgia,serif;--sans:"Bricolage Grotesque",system-ui,sans-serif;--hand:"Caveat",cursive;--ease:cubic-bezier(.22,.8,.24,1);--max:1240px;--g:clamp(20px,4vw,56px)}
 *{box-sizing:border-box;margin:0;padding:0}body{font:400 18px/1.6 var(--sans);color:var(--ink);background:var(--canvas);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:6px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
@@ -116,10 +116,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:1024px){.menu{display:none}.hero-grid,.recipes,.sgrid,.vgrid{grid-template-columns:1fr}.fill{position:static}.n1{left:12px}.n2{right:12px}.strip-grid{grid-template-columns:1fr 1fr}.strip figure:nth-child(3){display:none}}
 @media (max-width:640px){.nav .status{display:none}.ribbon .wrap{font-size:12px}.book .wrap{padding-left:calc(var(--g) + 24px)}.book::before{left:22px}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;background:var(--ink);border-radius:999px}.callbar a{flex:1;height:46px;border-radius:999px;display:grid;place-items:center;font-weight:800;color:#fff}.callbar .c1{background:var(--primary)}footer{padding-bottom:96px}}
 @media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important}html:not(.force-motion) .hero h1 em path{stroke-dashoffset:0}}
+
+/* ===== v3: Minas — tile red, sunflower, forest green on white; Shrikhand + Bricolage ===== */
+:root{--primary:#C0391B;--primary-active:#9C2C12;--yellow:#FFB800;--yellow-soft:#FFB800;--canvas:#ffffff;--paper:#ffffff;--soft:#0F4D2E;--ink:#1A1410;--body:#3A2F26;--muted:#6E6358;--rule:#C9D8F0;--margin:#E8462A;--green:#0F4D2E}
+body{background:#fff}
+h1,h2,.brand,.recipe h3,.fill h3,.addr b{font-weight:400}
+.hero h1{font-size:clamp(40px,5.2vw,84px);line-height:1.06;letter-spacing:0}.hero h1 em{color:var(--primary)}.hero h1 em path{stroke:var(--yellow)}
+.ribbon{background:var(--green)}.ribbon .hand{color:var(--yellow)}
+.nav{background:rgba(255,255,255,.96)}.brand{color:var(--primary);font-size:32px}.brand .hand{font-family:var(--hand)}
+.btn-paper{border-color:var(--ink);background:#fff}.btn-paper:hover{background:var(--yellow)}
+.photo .frame{background:var(--green)}
+.note{background:#fff}.note::before{background:rgba(255,184,0,.75)}
+.book{background:#fff repeating-linear-gradient(180deg,transparent 0 39px,var(--rule) 39px 40px)}
+.book h2,.story h2,.visit h2{font-size:clamp(36px,4.4vw,64px)}
+.recipe{border-bottom-color:var(--rule)}.recipe.feat h3{color:var(--primary)}
+.fill{background:var(--green);color:#fff;border:0}.fill p{color:#BFD6C8}.chips button{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}.chips button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}.picked{color:#fff}.picked b{color:var(--yellow)}
+.strip figcaption{background:var(--yellow);color:var(--ink)}
+.chapter{background:var(--yellow)}.chapter .hand{color:var(--primary)}.chapter .sig{color:#5A3A00}
+.visit{background:var(--primary)}.visit .eyebrow{color:#FFE2A6}.hours{background:#fff}.hours tr.today td{color:var(--primary)}
+.dot.open{background:#2FA35A}
+.callbar{background:var(--green)}
 </style>
 </head>
 <body>
-<div class="ribbon"><div class="wrap"><span class="hand">novo capítulo</span><span>Reabrimos no final de outubro de 2026 — obrigada, comunidade.</span></div></div>
+<div class="ribbon"><div class="wrap"><span class="hand">novo capítulo</span><span>Reabriu no final de outubro de 2026, com o apoio da comunidade.</span></div></div>
 <header class="nav" data-nav><div class="wrap">
   <a href="#top" class="brand">matuta <span class="hand">quitandeira mineira</span></a>
   <nav class="menu" aria-label="Secções"><a href="#quitanda">Da quitanda</a><a href="#historia">A nossa história</a><a href="#visitar">Horário</a></nav>
@@ -131,26 +151,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap hero-grid">
     <div>
       <div class="eyebrow" data-intro>Quitanda mineira · Penha de França</div>
-      <h1 data-intro-lines aria-label="O sabor de Minas, de volta à Penha de França.">
-        <span class="ln"><span>O sabor de Minas,</span></span>
-        <span class="ln"><span><em>de volta<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 10"/></svg></em> à</span></span>
-        <span class="ln"><span>Penha de França.</span></span>
+      <h1 data-intro-lines aria-label="Senta, se acomoda, à vontade, tá em casa, toma um copo.">
+        <span class="ln"><span>Senta, se acomoda,</span></span>
+        <span class="ln"><span><em>à vontade<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 10"/></svg></em>,</span></span>
+        <span class="ln"><span>tá em casa, toma um copo.</span></span>
       </h1>
-      <p data-intro>Pão de queijo e bolos à fatia feitos a partir dos cadernos de receitas das avós. Um novo capítulo, com as mesmas receitas de sempre.</p>
-      <div class="actions" data-intro><a class="btn btn-primary" href="#quitanda">Ver a quitanda</a><a class="btn btn-paper" href="#visitar">Horário e morada</a></div>
+      <p data-intro>Quitandeira mineira na Penha de França: pão de queijo e bolos à fatia, a partir dos cadernos de receitas das avós.</p>
+      <div class="actions" data-intro><a class="btn btn-primary" href="https://linklist.bio/matuta" target="_blank" rel="noopener">Encomendar</a><a class="btn btn-paper" href="#quitanda">Ver a quitanda</a><a class="btn btn-paper" href="#visitar">Horário e morada</a></div>
     </div>
     <div class="photo">
       <div class="frame" data-unveil><img src="https://images.unsplash.com/photo-1598142982901-df6cec10ae35?auto=format&fit=crop&w=1100&q=80" alt="Pães de queijo dourados num cesto de verga" fetchpriority="high" data-parallax="6"></div>
-      <div class="note n1" data-intro>pão de queijo quentinho, como em Minas</div>
-      <div class="note n2" data-intro>receita da avó ♥</div>
+      <div class="note n1" data-intro>pão de queijo simples ou recheado</div>
+      <div class="note n2" data-intro>dos cadernos das avós</div>
     </div>
   </div>
 </section>
 
 <section class="book" id="quitanda">
   <div class="wrap">
-    <div class="eyebrow reveal">Da quitanda</div>
-    <h2 class="reveal">Do caderno <span class="hand" style="font-size:1.1em">para a vitrine.</span></h2>
+    <div class="eyebrow reveal">Pão de queijo e bolos à fatia</div>
+    <h2 class="reveal">Da quitanda</h2>
     <div class="recipes">
       <div data-stagger>
         <div class="recipe feat"><h3>Pão de queijo</h3><span class="hand">simples ou recheado</span></div>
@@ -184,31 +204,32 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="story" id="historia">
   <div class="wrap sgrid">
     <div>
-      <div class="eyebrow reveal">A nossa história</div>
-      <h2 class="reveal">Escrito à mão, <span class="hand" style="font-size:1.1em">feito com carinho.</span></h2>
+      <div class="eyebrow reveal">Eduarda Meireles</div>
+      <h2 class="reveal">A nossa história</h2>
       <p class="reveal">A Matuta é uma quitanda mineira na Penha de França, criada pela Eduarda Meireles a partir dos cadernos de receitas das avós, escritos à mão.</p>
-      <p class="reveal">Um cantinho mineiro em Lisboa — para um café com pão de queijo quentinho, uma fatia de bolo ou para levar para casa.</p>
+      <p class="reveal">Pão de queijo e bolos à fatia, para comer cá ou para levar.</p>
     </div>
     <div class="chapter reveal">
       <div class="hand">Um novo capítulo</div>
       <p style="margin-top:14px">Em maio de 2026 um incêndio destruiu grande parte do espaço. Com o apoio da comunidade, a Matuta voltou a abrir portas no final de outubro — e começa agora um novo capítulo.</p>
-      <div class="sig">— obrigada a todos</div>
+      
     </div>
   </div>
 </section>
 
 <section class="visit" id="visitar">
   <div class="wrap">
-    <div class="eyebrow reveal">Horário &amp; morada</div>
-    <h2 class="reveal">Venha matar saudades de Minas.</h2>
+    <div class="eyebrow reveal">Penha de França</div>
+    <h2 class="reveal">Horário &amp; morada</h2>
     <div class="vgrid">
       <div class="hours reveal">
         <div class="now"><span class="dot" data-status-dot></span><span data-status>Horário</span></div>
         <table>
-          <tr data-days="2,3,4,5,6"><td>Terça a sábado</td><td>09:00 – 18:00</td></tr>
+          <tr data-days="2,3,4"><td>Terça a quinta</td><td>10:00 – 18:00</td></tr>
+          <tr data-days="5,6"><td>Sexta e sábado</td><td>10:00 – 21:00</td></tr>
           <tr data-days="0,1"><td>Domingo e segunda</td><td>Encerrado</td></tr>
         </table>
-        <span class="hand">horário a confirmar após a reabertura</span>
+        <span class="hand">horário publicado no Instagram</span>
       </div>
       <div class="reveal">
         <div class="addr"><b>Rua Actor Vale, 15B</b><span>1900-078 Lisboa · Penha de França</span></div>
@@ -219,9 +240,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 </main>
-<footer><div class="wrap"><span>© 2026 Matuta – Quitandeira Mineira · Penha de França, Lisboa</span><span>Protótipo — fotografias ilustrativas, horário e telefone a confirmar</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Matuta – Quitandeira Mineira · Penha de França, Lisboa</span><span>Protótipo — fotografias ilustrativas, telefone a confirmar</span></div></footer>
 <div class="callbar"><a class="c1" href="tel:+351216042646">Ligar</a><a href="#visitar">Horário</a></div>
-<script type="application/json" id="hours">{"0":null,"1":null,"2":["09:00","18:00"],"3":["09:00","18:00"],"4":["09:00","18:00"],"5":["09:00","18:00"],"6":["09:00","18:00"]}</script>
+<script type="application/json" id="hours">{"0":null,"1":null,"2":["10:00","18:00"],"3":["10:00","18:00"],"4":["10:00","18:00"],"5":["10:00","21:00"],"6":["10:00","21:00"]}</script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="motion.js"></script>

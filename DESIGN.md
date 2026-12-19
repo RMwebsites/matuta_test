@@ -27,3 +27,11 @@ Warm paper canvas, serif for feeling, pills, colour-blocked bands, long silences
 - Scroll: fade + 28px rise once; groups cascade at 90ms; gentle parallax ≤ 8%; scroll-lit words where marked.
 - Hover: image zoom ≤ 1.05, ≤ 4px lift, underline draws.
 - No bounce, no spin, no scroll-jacking. Fully disabled under `prefers-reduced-motion` (add `?motion` to the URL to preview anyway). The page is complete if GSAP fails to load.
+
+
+## v3 (dez 2026) — current
+- **Palette:** Tile red #C0391B · sunflower #FFB800 · Minas green #0F4D2E · white, blue-ruled notebook. No beige, cream or pastel backgrounds.
+- **Typography:** Shrikhand (hand-painted sign) + Bricolage Grotesque + Caveat (notes).
+- **Slogan policy:** only the client's own words from Instagram. Real bio slogan verbatim: "Senta, se acomoda, à vontade, tá em casa, toma um copo." Hours updated from bio (Ter–Qui 10–18, Sex–Sáb 10–21).
+- Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
+- Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
