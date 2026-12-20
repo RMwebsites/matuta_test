@@ -35,3 +35,9 @@ Warm paper canvas, serif for feeling, pills, colour-blocked bands, long silences
 - **Slogan policy:** only the client's own words from Instagram. Real bio slogan verbatim: "Senta, se acomoda, à vontade, tá em casa, toma um copo." Hours updated from bio (Ter–Qui 10–18, Sex–Sáb 10–21).
 - Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
 - Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
+
+## v4 (20 dez 2026) — Instagram colours, current
+- **Palette (from @ma.tuta):** burnt orange #B0561F (logo #BB6023, darkened for AA) · navy #092F54 (highlight "Mineirês") · yellow #F8CB00 · pink #EE8FA0 / tape #F5B3BE (the M in the logo) · white. Replaces tile red + forest green.
+- Typography, layout and slogan policy unchanged from v3.
+- **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
+- **60fps:** no backdrop blur on sticky/fixed bars; motion.js v6 (rAF nav, diffed word reveal, force3D, scrub .4 parallax, layers released after reveals).
