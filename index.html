@@ -7,7 +7,7 @@
 <meta name="description" content="Quitanda mineira na Penha de França, Lisboa. Pão de queijo simples ou recheado e bolos à fatia feitos a partir dos cadernos de receitas das avós.">
 <meta property="og:title" content="Matuta — O sabor de Minas, de volta à Penha de França">
 <meta property="og:description" content="Pão de queijo e bolos à fatia, com as receitas de sempre.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1598142982901-df6cec10ae35?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta property="og:image" content="https://images.unsplash.com/photo-1598142982901-df6cec10ae35?auto=format&fit=crop&w=1100&h=1190&q=78">
 <!-- SEO (googleopt) -->
 <link rel="canonical" href="https://rmwebsites.github.io/matuta_test/">
 <!-- Protótipo ainda não aprovado pelo cliente: retirar a linha seguinte no lançamento (domínio próprio). -->
@@ -63,7 +63,7 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23BB6023'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='30' text-anchor='middle' fill='%23FDF7EC'%3Em%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]motion\b/.test(location.search)){document.documentElement.classList.add('m');setTimeout(()=>document.documentElement.classList.remove('m'),3000)}</script>
 <style>
 :root{--primary:#B5532F;--primary-active:#953F21;--yellow:#E0A526;--yellow-soft:#F8E3B0;--canvas:#FDF7EC;--paper:#FFFCF5;--soft:#F4E3C8;--ink:#2E2418;--body:#4D4030;--muted:#7A6A55;--rule:#E8D9C0;--margin:#E7A48C;--green:#3F6B45;
@@ -190,6 +190,17 @@ h1,h2,.brand,.recipe h3,.fill h3,.addr b{font-weight:400}
 .callbar{background:var(--green)}
 
 .map{background:#092F54}
+/* ===== v6: match with the Instagram feed (25 Dec 2026) ===== */
+:root{--navy:#0B2F6B;--red:#D3201F;--primary:#BB4E12;--primary-active:#933B0A;--yellow:#F6C70A;--yellow-soft:#F6C70A;--pink:#F6B3C6;--ink:#14213A;--body:#2B3448;--muted:#5A6172;--green:#0B2F6B;--serif:"Bangers",Impact,sans-serif}
+.ribbon{background:var(--navy)}.brand{font-size:34px;letter-spacing:.02em;align-items:center;color:var(--navy)}.brand i{font-style:normal;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#BB6324;color:var(--pink);text-shadow:3px 0 0 var(--navy);font-size:34px}.brand .hand{color:var(--body);font-weight:700}
+.hero{background:var(--yellow);padding:0 0 clamp(48px,6vw,84px)}.hero::before{content:"";display:block;height:clamp(34px,4.600vw,64px);background:repeating-linear-gradient(90deg,var(--red) 0 44px,#fff 44px 88px);margin-bottom:clamp(28px,4vw,60px);-webkit-mask:radial-gradient(circle at 22px 0,#000 0 100%) ;border-bottom:5px solid var(--navy)}
+.hero h1{font-size:clamp(50px,5.700vw,94px);white-space:nowrap;line-height:.98;letter-spacing:.005em;text-transform:uppercase;color:var(--navy);text-shadow:3px 3px 0 #fff;margin-top:0}.hero h1 em{color:var(--red)}.hero h1 em svg{display:none}.hero h1 .ln{padding:.08em .12em .12em 0}
+.hero p{color:var(--ink);font-weight:500}.hero .btn-primary{background:var(--red)}.hero .btn-primary:hover{background:#A81413}.photo .frame{border-radius:8px;border:8px solid #fff;aspect-ratio:1/.98}.note{display:none}
+.book{background:#fff repeating-linear-gradient(90deg,#F6F3B4 0 26px,#fff 26px 52px);border-radius:0;margin:0;box-shadow:none}.book::before{display:none}.book .wrap{padding-left:var(--g);max-width:var(--max)}.book .recipes>div{background:#fff;border-radius:14px;padding:14px 28px}
+.book h2,.story h2,.visit h2{font-size:clamp(50px,6vw,92px);letter-spacing:.01em;line-height:.95;text-transform:uppercase;margin:0}.book h2,.story h2{color:var(--navy);text-shadow:3px 3px 0 var(--yellow)}.recipe h3,.fill h3,.addr b{font-size:32px;letter-spacing:.02em}.recipe{border-bottom:1.500px dashed #B9C2D3}.recipe.feat h3{color:var(--red)}
+.fill{border-radius:14px}.strip figure{border-radius:8px}.chapter{background:var(--pink);border-radius:14px}.chapter .hand{font-family:var(--serif);font-weight:400;color:var(--navy);letter-spacing:.01em}
+.visit{background:#B5481A;border-radius:0;margin:0}.visit h2{text-shadow:3px 3px 0 var(--navy)}.hours{border-radius:14px}
+@media (max-width:640px){.brand .hand{display:none}.ribbon .hand{display:none}.hours{padding:22px 18px}.hours td{font-size:16px}.hours td:last-child{white-space:nowrap}.hero h1{font-size:8.800vw}.hero p{margin-top:14px}.callbar .c1{background:var(--red)}.recipe{grid-template-columns:1fr auto}.recipe h3{font-size:28px}.book .recipes>div{padding:8px 18px}.book .wrap{padding-left:var(--g)}}
 /* ===== perf (60fps): no live backdrop blur on sticky/fixed bars (it repaints every scroll frame); moving layers promoted ===== */
 .nav,.callbar,.caption{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .nav{will-change:transform}
@@ -198,7 +209,7 @@ h1,h2,.brand,.recipe h3,.fill h3,.addr b{font-weight:400}
 <body>
 <div class="ribbon"><div class="wrap"><span class="hand">novo capítulo</span><span>Reabriu no final de outubro de 2026, com o apoio da comunidade.</span></div></div>
 <header class="nav" data-nav><div class="wrap">
-  <a href="#top" class="brand">matuta <span class="hand">quitandeira mineira</span></a>
+  <a href="#top" class="brand"><i aria-hidden="true">M</i>Matuta <span class="hand">quitandeira mineira</span></a>
   <nav class="menu" aria-label="Secções"><a href="#quitanda">Da quitanda</a><a href="#historia">A nossa história</a><a href="#visitar">Horário</a></nav>
   <span class="status"><span class="dot" data-status-dot></span><span data-status>Penha de França</span></span>
 </div></header>
@@ -207,7 +218,7 @@ h1,h2,.brand,.recipe h3,.fill h3,.addr b{font-weight:400}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow" data-intro>Quitanda mineira · Penha de França</div>
+      
       <h1 data-intro-lines aria-label="Senta, se acomoda, à vontade, tá em casa, toma um copo.">
         <span class="ln"><span>Senta, se acomoda,</span></span>
         <span class="ln"><span><em>à vontade<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 10"/></svg></em>,</span></span>
@@ -226,7 +237,7 @@ h1,h2,.brand,.recipe h3,.fill h3,.addr b{font-weight:400}
 
 <section class="book" id="quitanda">
   <div class="wrap">
-    <div class="eyebrow reveal">Pão de queijo e bolos à fatia</div>
+    
     <h2 class="reveal">Da quitanda</h2>
     <div class="recipes">
       <div data-stagger>
@@ -261,14 +272,14 @@ h1,h2,.brand,.recipe h3,.fill h3,.addr b{font-weight:400}
 <section class="story" id="historia">
   <div class="wrap sgrid">
     <div>
-      <div class="eyebrow reveal">Eduarda Meireles</div>
+      
       <h2 class="reveal">A nossa história</h2>
       <p class="reveal">A Matuta é uma quitanda mineira na Penha de França, criada pela Eduarda Meireles a partir dos cadernos de receitas das avós, escritos à mão.</p>
       <p class="reveal">Pão de queijo e bolos à fatia, para comer cá ou para levar.</p>
     </div>
     <div class="chapter reveal">
       <div class="hand">Um novo capítulo</div>
-      <p style="margin-top:14px">Em maio de 2026 um incêndio destruiu grande parte do espaço. Com o apoio da comunidade, a Matuta voltou a abrir portas no final de outubro — e começa agora um novo capítulo.</p>
+      <p style="margin-top:14px">Em maio de 2026 um incêndio destruiu grande parte do espaço. Com o apoio da comunidade, a Matuta voltou a abrir portas no final de outubro e começa agora um novo capítulo.</p>
       
     </div>
   </div>
@@ -276,7 +287,7 @@ h1,h2,.brand,.recipe h3,.fill h3,.addr b{font-weight:400}
 
 <section class="visit" id="visitar">
   <div class="wrap">
-    <div class="eyebrow reveal">Penha de França</div>
+    
     <h2 class="reveal">Horário &amp; morada</h2>
     <div class="vgrid">
       <div class="hours reveal">
@@ -296,7 +307,7 @@ h1,h2,.brand,.recipe h3,.fill h3,.addr b{font-weight:400}
   </div>
 </section>
 </main>
-<footer><div class="wrap"><span>© 2026 Matuta – Quitandeira Mineira · Penha de França, Lisboa</span><span>Protótipo — fotografias ilustrativas, telefone a confirmar</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Matuta – Quitandeira Mineira · Penha de França, Lisboa</span><span>Protótipo: fotografias ilustrativas, telefone a confirmar</span></div></footer>
 <div class="callbar"><a class="c1" href="tel:+351216042646">Ligar</a><a href="#visitar">Horário</a></div>
 <script type="application/json" id="hours">{"0":null,"1":null,"2":["10:00","18:00"],"3":["10:00","18:00"],"4":["10:00","18:00"],"5":["10:00","21:00"],"6":["10:00","21:00"]}</script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
